@@ -1,0 +1,884 @@
+[
+  {
+    "action": "Walk_Forward",
+    "frame": 1,
+    "finite": true,
+    "shoulder": {
+      "p99": 1.201,
+      "over2_pct": 0.0
+    },
+    "elbow": {
+      "p99": 1.137,
+      "over2_pct": 0.0
+    },
+    "hip": {
+      "p99": 1.253,
+      "over2_pct": 0.07
+    },
+    "knee": {
+      "p99": 1.071,
+      "over2_pct": 0.0
+    }
+  },
+  {
+    "action": "Walk_Forward",
+    "frame": 5,
+    "finite": true,
+    "shoulder": {
+      "p99": 1.207,
+      "over2_pct": 0.0
+    },
+    "elbow": {
+      "p99": 1.138,
+      "over2_pct": 0.0
+    },
+    "hip": {
+      "p99": 1.222,
+      "over2_pct": 0.058
+    },
+    "knee": {
+      "p99": 1.079,
+      "over2_pct": 0.0
+    }
+  },
+  {
+    "action": "Walk_Forward",
+    "frame": 9,
+    "finite": true,
+    "shoulder": {
+      "p99": 1.215,
+      "over2_pct": 0.0
+    },
+    "elbow": {
+      "p99": 1.137,
+      "over2_pct": 0.0
+    },
+    "hip": {
+      "p99": 1.232,
+      "over2_pct": 0.0
+    },
+    "knee": {
+      "p99": 1.123,
+      "over2_pct": 0.0
+    }
+  },
+  {
+    "action": "Walk_Forward",
+    "frame": 13,
+    "finite": true,
+    "shoulder": {
+      "p99": 1.207,
+      "over2_pct": 0.0
+    },
+    "elbow": {
+      "p99": 1.138,
+      "over2_pct": 0.0
+    },
+    "hip": {
+      "p99": 1.364,
+      "over2_pct": 0.088
+    },
+    "knee": {
+      "p99": 1.119,
+      "over2_pct": 0.0
+    }
+  },
+  {
+    "action": "Walk_Forward",
+    "frame": 17,
+    "finite": true,
+    "shoulder": {
+      "p99": 1.201,
+      "over2_pct": 0.0
+    },
+    "elbow": {
+      "p99": 1.137,
+      "over2_pct": 0.0
+    },
+    "hip": {
+      "p99": 1.256,
+      "over2_pct": 0.07
+    },
+    "knee": {
+      "p99": 1.071,
+      "over2_pct": 0.0
+    }
+  },
+  {
+    "action": "Walk_Forward",
+    "frame": 21,
+    "finite": true,
+    "shoulder": {
+      "p99": 1.212,
+      "over2_pct": 0.0
+    },
+    "elbow": {
+      "p99": 1.134,
+      "over2_pct": 0.0
+    },
+    "hip": {
+      "p99": 1.225,
+      "over2_pct": 0.07
+    },
+    "knee": {
+      "p99": 1.079,
+      "over2_pct": 0.0
+    }
+  },
+  {
+    "action": "Walk_Forward",
+    "frame": 25,
+    "finite": true,
+    "shoulder": {
+      "p99": 1.22,
+      "over2_pct": 0.0
+    },
+    "elbow": {
+      "p99": 1.132,
+      "over2_pct": 0.0
+    },
+    "hip": {
+      "p99": 1.227,
+      "over2_pct": 0.0
+    },
+    "knee": {
+      "p99": 1.134,
+      "over2_pct": 0.0
+    }
+  },
+  {
+    "action": "Walk_Forward",
+    "frame": 29,
+    "finite": true,
+    "shoulder": {
+      "p99": 1.212,
+      "over2_pct": 0.0
+    },
+    "elbow": {
+      "p99": 1.134,
+      "over2_pct": 0.0
+    },
+    "hip": {
+      "p99": 1.358,
+      "over2_pct": 0.082
+    },
+    "knee": {
+      "p99": 1.13,
+      "over2_pct": 0.0
+    }
+  },
+  {
+    "action": "Walk_Forward",
+    "frame": 33,
+    "finite": true,
+    "shoulder": {
+      "p99": 1.201,
+      "over2_pct": 0.0
+    },
+    "elbow": {
+      "p99": 1.137,
+      "over2_pct": 0.0
+    },
+    "hip": {
+      "p99": 1.253,
+      "over2_pct": 0.07
+    },
+    "knee": {
+      "p99": 1.071,
+      "over2_pct": 0.0
+    }
+  },
+  {
+    "action": "Run_Forward",
+    "frame": 1,
+    "finite": true,
+    "shoulder": {
+      "p99": 1.201,
+      "over2_pct": 0.0
+    },
+    "elbow": {
+      "p99": 1.137,
+      "over2_pct": 0.0
+    },
+    "hip": {
+      "p99": 1.361,
+      "over2_pct": 0.105
+    },
+    "knee": {
+      "p99": 1.103,
+      "over2_pct": 0.0
+    }
+  },
+  {
+    "action": "Run_Forward",
+    "frame": 5,
+    "finite": true,
+    "shoulder": {
+      "p99": 1.213,
+      "over2_pct": 0.0
+    },
+    "elbow": {
+      "p99": 1.138,
+      "over2_pct": 0.0
+    },
+    "hip": {
+      "p99": 1.285,
+      "over2_pct": 0.041
+    },
+    "knee": {
+      "p99": 1.131,
+      "over2_pct": 0.0
+    }
+  },
+  {
+    "action": "Run_Forward",
+    "frame": 9,
+    "finite": true,
+    "shoulder": {
+      "p99": 1.207,
+      "over2_pct": 0.0
+    },
+    "elbow": {
+      "p99": 1.138,
+      "over2_pct": 0.0
+    },
+    "hip": {
+      "p99": 1.442,
+      "over2_pct": 0.099
+    },
+    "knee": {
+      "p99": 1.144,
+      "over2_pct": 0.0
+    }
+  },
+  {
+    "action": "Run_Forward",
+    "frame": 13,
+    "finite": true,
+    "shoulder": {
+      "p99": 1.212,
+      "over2_pct": 0.0
+    },
+    "elbow": {
+      "p99": 1.134,
+      "over2_pct": 0.0
+    },
+    "hip": {
+      "p99": 1.33,
+      "over2_pct": 0.123
+    },
+    "knee": {
+      "p99": 1.109,
+      "over2_pct": 0.0
+    }
+  },
+  {
+    "action": "Run_Forward",
+    "frame": 17,
+    "finite": true,
+    "shoulder": {
+      "p99": 1.219,
+      "over2_pct": 0.0
+    },
+    "elbow": {
+      "p99": 1.134,
+      "over2_pct": 0.0
+    },
+    "hip": {
+      "p99": 1.357,
+      "over2_pct": 0.041
+    },
+    "knee": {
+      "p99": 1.173,
+      "over2_pct": 0.0
+    }
+  },
+  {
+    "action": "Run_Forward",
+    "frame": 21,
+    "finite": true,
+    "shoulder": {
+      "p99": 1.201,
+      "over2_pct": 0.0
+    },
+    "elbow": {
+      "p99": 1.137,
+      "over2_pct": 0.0
+    },
+    "hip": {
+      "p99": 1.361,
+      "over2_pct": 0.105
+    },
+    "knee": {
+      "p99": 1.103,
+      "over2_pct": 0.0
+    }
+  },
+  {
+    "action": "Stage04_Sit_Stand",
+    "frame": 1,
+    "finite": true,
+    "shoulder": {
+      "p99": 1.215,
+      "over2_pct": 0.0
+    },
+    "elbow": {
+      "p99": 1.145,
+      "over2_pct": 0.0
+    },
+    "hip": {
+      "p99": 1.361,
+      "over2_pct": 0.105
+    },
+    "knee": {
+      "p99": 1.103,
+      "over2_pct": 0.0
+    }
+  },
+  {
+    "action": "Stage04_Sit_Stand",
+    "frame": 9,
+    "finite": true,
+    "shoulder": {
+      "p99": 1.215,
+      "over2_pct": 0.0
+    },
+    "elbow": {
+      "p99": 1.145,
+      "over2_pct": 0.0
+    },
+    "hip": {
+      "p99": 1.361,
+      "over2_pct": 0.105
+    },
+    "knee": {
+      "p99": 1.103,
+      "over2_pct": 0.0
+    }
+  },
+  {
+    "action": "Stage04_Sit_Stand",
+    "frame": 17,
+    "finite": true,
+    "shoulder": {
+      "p99": 1.215,
+      "over2_pct": 0.0
+    },
+    "elbow": {
+      "p99": 1.145,
+      "over2_pct": 0.0
+    },
+    "hip": {
+      "p99": 1.361,
+      "over2_pct": 0.105
+    },
+    "knee": {
+      "p99": 1.103,
+      "over2_pct": 0.0
+    }
+  },
+  {
+    "action": "Stage04_Sit_Stand",
+    "frame": 25,
+    "finite": true,
+    "shoulder": {
+      "p99": 1.215,
+      "over2_pct": 0.0
+    },
+    "elbow": {
+      "p99": 1.145,
+      "over2_pct": 0.0
+    },
+    "hip": {
+      "p99": 1.361,
+      "over2_pct": 0.105
+    },
+    "knee": {
+      "p99": 1.103,
+      "over2_pct": 0.0
+    }
+  },
+  {
+    "action": "Stage04_Sit_Stand",
+    "frame": 33,
+    "finite": true,
+    "shoulder": {
+      "p99": 1.215,
+      "over2_pct": 0.0
+    },
+    "elbow": {
+      "p99": 1.145,
+      "over2_pct": 0.0
+    },
+    "hip": {
+      "p99": 1.361,
+      "over2_pct": 0.105
+    },
+    "knee": {
+      "p99": 1.103,
+      "over2_pct": 0.0
+    }
+  },
+  {
+    "action": "Stage04_Sit_Stand",
+    "frame": 41,
+    "finite": true,
+    "shoulder": {
+      "p99": 1.215,
+      "over2_pct": 0.0
+    },
+    "elbow": {
+      "p99": 1.145,
+      "over2_pct": 0.0
+    },
+    "hip": {
+      "p99": 1.361,
+      "over2_pct": 0.105
+    },
+    "knee": {
+      "p99": 1.103,
+      "over2_pct": 0.0
+    }
+  },
+  {
+    "action": "Stage04_Sit_Stand",
+    "frame": 49,
+    "finite": true,
+    "shoulder": {
+      "p99": 1.215,
+      "over2_pct": 0.0
+    },
+    "elbow": {
+      "p99": 1.145,
+      "over2_pct": 0.0
+    },
+    "hip": {
+      "p99": 1.361,
+      "over2_pct": 0.105
+    },
+    "knee": {
+      "p99": 1.103,
+      "over2_pct": 0.0
+    }
+  },
+  {
+    "action": "Stage04_Body_Detail",
+    "frame": 1,
+    "finite": true,
+    "shoulder": {
+      "p99": 1.215,
+      "over2_pct": 0.0
+    },
+    "elbow": {
+      "p99": 1.145,
+      "over2_pct": 0.0
+    },
+    "hip": {
+      "p99": 1.0,
+      "over2_pct": 0.0
+    },
+    "knee": {
+      "p99": 1.0,
+      "over2_pct": 0.0
+    }
+  },
+  {
+    "action": "Stage04_Body_Detail",
+    "frame": 13,
+    "finite": true,
+    "shoulder": {
+      "p99": 2.656,
+      "over2_pct": 4.866
+    },
+    "elbow": {
+      "p99": 1.507,
+      "over2_pct": 0.114
+    },
+    "hip": {
+      "p99": 1.0,
+      "over2_pct": 0.0
+    },
+    "knee": {
+      "p99": 1.0,
+      "over2_pct": 0.0
+    }
+  },
+  {
+    "action": "Stage04_Body_Detail",
+    "frame": 25,
+    "finite": true,
+    "shoulder": {
+      "p99": 1.449,
+      "over2_pct": 0.0
+    },
+    "elbow": {
+      "p99": 1.384,
+      "over2_pct": 0.0
+    },
+    "hip": {
+      "p99": 1.0,
+      "over2_pct": 0.0
+    },
+    "knee": {
+      "p99": 1.0,
+      "over2_pct": 0.0
+    }
+  },
+  {
+    "action": "Stage04_Body_Detail",
+    "frame": 37,
+    "finite": true,
+    "shoulder": {
+      "p99": 1.163,
+      "over2_pct": 0.0
+    },
+    "elbow": {
+      "p99": 1.285,
+      "over2_pct": 0.0
+    },
+    "hip": {
+      "p99": 1.0,
+      "over2_pct": 0.0
+    },
+    "knee": {
+      "p99": 1.0,
+      "over2_pct": 0.0
+    }
+  },
+  {
+    "action": "Stage04_Body_Detail",
+    "frame": 49,
+    "finite": true,
+    "shoulder": {
+      "p99": 1.215,
+      "over2_pct": 0.0
+    },
+    "elbow": {
+      "p99": 1.145,
+      "over2_pct": 0.0
+    },
+    "hip": {
+      "p99": 1.0,
+      "over2_pct": 0.0
+    },
+    "knee": {
+      "p99": 1.0,
+      "over2_pct": 0.0
+    }
+  },
+  {
+    "action": "Stage04_Body_Detail",
+    "frame": 61,
+    "finite": true,
+    "shoulder": {
+      "p99": 1.215,
+      "over2_pct": 0.0
+    },
+    "elbow": {
+      "p99": 1.145,
+      "over2_pct": 0.0
+    },
+    "hip": {
+      "p99": 1.0,
+      "over2_pct": 0.0
+    },
+    "knee": {
+      "p99": 1.0,
+      "over2_pct": 0.0
+    }
+  },
+  {
+    "action": "Stage04_Body_Detail",
+    "frame": 73,
+    "finite": true,
+    "shoulder": {
+      "p99": 1.215,
+      "over2_pct": 0.0
+    },
+    "elbow": {
+      "p99": 1.145,
+      "over2_pct": 0.0
+    },
+    "hip": {
+      "p99": 1.0,
+      "over2_pct": 0.0
+    },
+    "knee": {
+      "p99": 1.0,
+      "over2_pct": 0.0
+    }
+  },
+  {
+    "action": "Stage04_Body_Detail",
+    "frame": 85,
+    "finite": true,
+    "shoulder": {
+      "p99": 1.215,
+      "over2_pct": 0.0
+    },
+    "elbow": {
+      "p99": 1.145,
+      "over2_pct": 0.0
+    },
+    "hip": {
+      "p99": 1.0,
+      "over2_pct": 0.0
+    },
+    "knee": {
+      "p99": 1.0,
+      "over2_pct": 0.0
+    }
+  },
+  {
+    "action": "Stage04_Body_Detail",
+    "frame": 97,
+    "finite": true,
+    "shoulder": {
+      "p99": 1.215,
+      "over2_pct": 0.0
+    },
+    "elbow": {
+      "p99": 1.145,
+      "over2_pct": 0.0
+    },
+    "hip": {
+      "p99": 1.0,
+      "over2_pct": 0.0
+    },
+    "knee": {
+      "p99": 1.0,
+      "over2_pct": 0.0
+    }
+  },
+  {
+    "action": "Stage04_Body_Detail",
+    "frame": 103,
+    "finite": true,
+    "shoulder": {
+      "p99": 1.215,
+      "over2_pct": 0.0
+    },
+    "elbow": {
+      "p99": 1.145,
+      "over2_pct": 0.0
+    },
+    "hip": {
+      "p99": 1.0,
+      "over2_pct": 0.0
+    },
+    "knee": {
+      "p99": 1.0,
+      "over2_pct": 0.0
+    }
+  },
+  {
+    "action": "Stage04_Body_Detail",
+    "frame": 109,
+    "finite": true,
+    "shoulder": {
+      "p99": 1.215,
+      "over2_pct": 0.0
+    },
+    "elbow": {
+      "p99": 1.145,
+      "over2_pct": 0.0
+    },
+    "hip": {
+      "p99": 1.793,
+      "over2_pct": 0.234
+    },
+    "knee": {
+      "p99": 1.034,
+      "over2_pct": 0.0
+    }
+  },
+  {
+    "action": "Stage04_Body_Detail",
+    "frame": 121,
+    "finite": true,
+    "shoulder": {
+      "p99": 1.215,
+      "over2_pct": 0.0
+    },
+    "elbow": {
+      "p99": 1.145,
+      "over2_pct": 0.0
+    },
+    "hip": {
+      "p99": 1.051,
+      "over2_pct": 0.0
+    },
+    "knee": {
+      "p99": 1.311,
+      "over2_pct": 0.0
+    }
+  },
+  {
+    "action": "Stage04_Body_Detail",
+    "frame": 133,
+    "finite": true,
+    "shoulder": {
+      "p99": 1.215,
+      "over2_pct": 0.0
+    },
+    "elbow": {
+      "p99": 1.145,
+      "over2_pct": 0.0
+    },
+    "hip": {
+      "p99": 1.361,
+      "over2_pct": 0.105
+    },
+    "knee": {
+      "p99": 1.103,
+      "over2_pct": 0.0
+    }
+  },
+  {
+    "action": "Stage04_Body_Detail",
+    "frame": 145,
+    "finite": true,
+    "shoulder": {
+      "p99": 1.215,
+      "over2_pct": 0.0
+    },
+    "elbow": {
+      "p99": 1.145,
+      "over2_pct": 0.0
+    },
+    "hip": {
+      "p99": 1.0,
+      "over2_pct": 0.0
+    },
+    "knee": {
+      "p99": 1.0,
+      "over2_pct": 0.0
+    }
+  },
+  {
+    "action": "Stage04_Turn",
+    "frame": 1,
+    "finite": true,
+    "shoulder": {
+      "p99": 1.215,
+      "over2_pct": 0.0
+    },
+    "elbow": {
+      "p99": 1.145,
+      "over2_pct": 0.0
+    },
+    "hip": {
+      "p99": 1.0,
+      "over2_pct": 0.0
+    },
+    "knee": {
+      "p99": 1.0,
+      "over2_pct": 0.0
+    }
+  },
+  {
+    "action": "Stage04_Turn",
+    "frame": 9,
+    "finite": true,
+    "shoulder": {
+      "p99": 1.215,
+      "over2_pct": 0.0
+    },
+    "elbow": {
+      "p99": 1.145,
+      "over2_pct": 0.0
+    },
+    "hip": {
+      "p99": 1.0,
+      "over2_pct": 0.0
+    },
+    "knee": {
+      "p99": 1.0,
+      "over2_pct": 0.0
+    }
+  },
+  {
+    "action": "Stage04_Turn",
+    "frame": 17,
+    "finite": true,
+    "shoulder": {
+      "p99": 1.215,
+      "over2_pct": 0.0
+    },
+    "elbow": {
+      "p99": 1.145,
+      "over2_pct": 0.0
+    },
+    "hip": {
+      "p99": 1.0,
+      "over2_pct": 0.0
+    },
+    "knee": {
+      "p99": 1.0,
+      "over2_pct": 0.0
+    }
+  },
+  {
+    "action": "Stage04_Turn",
+    "frame": 25,
+    "finite": true,
+    "shoulder": {
+      "p99": 1.215,
+      "over2_pct": 0.0
+    },
+    "elbow": {
+      "p99": 1.145,
+      "over2_pct": 0.0
+    },
+    "hip": {
+      "p99": 1.0,
+      "over2_pct": 0.0
+    },
+    "knee": {
+      "p99": 1.0,
+      "over2_pct": 0.0
+    }
+  },
+  {
+    "action": "Stage04_Turn",
+    "frame": 33,
+    "finite": true,
+    "shoulder": {
+      "p99": 1.215,
+      "over2_pct": 0.0
+    },
+    "elbow": {
+      "p99": 1.145,
+      "over2_pct": 0.0
+    },
+    "hip": {
+      "p99": 1.0,
+      "over2_pct": 0.0
+    },
+    "knee": {
+      "p99": 1.0,
+      "over2_pct": 0.0
+    }
+  },
+  {
+    "action": "Stage04_Turn",
+    "frame": 41,
+    "finite": true,
+    "shoulder": {
+      "p99": 1.215,
+      "over2_pct": 0.0
+    },
+    "elbow": {
+      "p99": 1.145,
+      "over2_pct": 0.0
+    },
+    "hip": {
+      "p99": 1.0,
+      "over2_pct": 0.0
+    },
+    "knee": {
+      "p99": 1.0,
+      "over2_pct": 0.0
+    }
+  }
+]
